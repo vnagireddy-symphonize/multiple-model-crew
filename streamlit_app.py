@@ -3,9 +3,12 @@ from main import ResearchCrew  # Import the ResearchCrew class from main.py
 import os
 
 st.title('Your Research Assistant')
-os.environ["OPENAI_API_KEY"] = st.secrets["OPENAI_API_KEY"]
-os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
-os.environ["SERPER_API_KEY"] = st.secrets["SERPER_API_KEY"]
+# os.environ["OPENAI_API_KEY"] = st.secrets["OPENAI_API_KEY"]
+# os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+# os.environ["SERPER_API_KEY"] = st.secrets["SERPER_API_KEY"]
+os.environ["OPENAI_API_KEY"] = 'your_actual_key_here'
+os.environ["GROQ_API_KEY"] = 'your_actual_key_here'
+os.environ["SERPER_API_KEY"] = 'your_actual_key_here'
 
 with st.sidebar:
     st.header('Enter Research Details')
